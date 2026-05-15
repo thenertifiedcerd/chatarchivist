@@ -1,0 +1,6 @@
+{
+  "name": "ChatArchivist",
+  "description": "Aggregate and export shared AI conversations from Gemini, ChatGPT, Claude, and more into Markdown, JSON, or PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
